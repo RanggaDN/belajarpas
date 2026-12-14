@@ -600,6 +600,10 @@ input[aria-invalid="true"] {
   font-size: 0.85rem;
   text-align: center;
 }
+.copyright {
+  margin-top: 8px;
+  font-weight: 700;
+}
 
 /* ANIMASI */
 @keyframes float {
