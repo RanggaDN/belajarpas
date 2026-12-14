@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BelajarPas | Kuis Gaya Belajar</title>
+    <meta
+      name="description"
+      content="Jawab 8 pertanyaan singkat, ketahui gaya belajarmu (visual, auditori, atau kinestetik), dan dapatkan tips yang bisa langsung dicoba."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" sizes="192x192" href="img/logo.png" />
+    <link rel="apple-touch-icon" href="img/logo.png" />
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- META PIXEL (placeholder, TIDAK aktif).
+       Untuk simulasi, ganti PIXEL_ID dengan ID asli lalu hapus tanda komentar.
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', 'PIXEL_ID');
+  </script>
+  --></head>
+  <body>
+    <header class="top">
+      <a class="brand" href="./" aria-label="BelajarPas, ke beranda">
+        <img
+          class="logo"
+          src="img/logo.png"
+          alt=""
+          aria-hidden="true"
+          width="38"
+          height="38"
+        />
+        <span>BelajarPas</span>
+      </a>
+      <div class="top-actions">
+        <button type="button" class="linkbtn" data-about>Tentang</button>
+        <button class="btn btn-small" type="button" data-start>
+          Mulai kuis
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- ============ LANDING ============ -->
+      <section id="landing" class="view">
+        <div class="hero">
+          <img
+            class="hero-img float"
+            src="img/landing.jpg"
+            alt="Seorang siswa belajar di meja dengan ikon mata, headphone, dan obeng melayang di sekitarnya"
+            width="1400"
+            height="788"
+          />
+          <div class="hero-text">
+            <span class="chip">Kuis gratis · ±2 menit · tanpa login</span>
+            <h1>Belajar lebih <mark>pas</mark> dengan gaya belajarmu.</h1>
+            <p class="lead">
+              Jawab 8 pertanyaan singkat, lalu ketahui kamu pembelajar
+              <b>visual</b>, <b>auditori</b>, atau <b>kinestetik</b>, lengkap
+              dengan tips yang bisa langsung dicoba.
+            </p>
+            <div class="cta-row">
+              <button class="btn btn-big" type="button" data-start>
+                Mulai kuis sekarang →
+              </button>
+              <span class="muted small center">Untuk siswa SMA</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="wrap">
+          <section class="block card">
+            <h2>Pernah merasa begini?</h2>
+            <div class="grid3">
+              <article class="mini">
+                <span class="emo">😵</span>
+                <h3>Belajar lama, hasil begitu-begitu saja</h3>
+                <p>Sudah baca berulang kali, tapi materi tetap sulit nempel.</p>
+              </article>
+              <article class="mini">
+                <span class="emo">🧩</span>
+                <h3>Cara belajar ikut-ikutan teman</h3>
+                <p>Cara yang cocok buat temanmu belum tentu cocok buat kamu.</p>
+              </article>
+              <article class="mini">
+                <span class="emo">⏳</span>
+                <h3>Waktu belajar terasa terbuang</h3>
+                <p>Padahal yang kurang sering hanya cara, bukan usaha.</p>
+              </article>
+            </div>
+          </section>
+
+          <section class="block">
+            <h2>Yang kamu dapat</h2>
+            <div class="grid3">
+              <article class="benefit b1">
+                <span class="emo">🔍</span>
+                <h3>Kenali gaya belajarmu</h3>
+                <p>Hasil jelas dalam bentuk persentase, bukan istilah rumit.</p>
+              </article>
+              <article class="benefit b2">
+                <span class="emo">💡</span>
+                <h3>Tips yang bisa dicoba hari ini</h3>
+                <p>Langkah praktis yang disesuaikan dengan hasilmu.</p>
+              </article>
+              <article class="benefit b3">
+                <span class="emo">⚡</span>
+                <h3>Cepat dan ringan</h3>
+                <p>8 pertanyaan pilihan ganda, nyaman dikerjakan dari HP.</p>
+              </article>
+            </div>
+          </section>
+
+          <section class="block card">
+            <h2>Cara kerjanya</h2>
+            <ol class="steps">
+              <li>
+                <b>Jawab 8 pertanyaan</b
+                ><span
+                  >Pilih jawaban yang paling menggambarkan kebiasaanmu.</span
+                >
+              </li>
+              <li>
+                <b>Isi nama dan email</b
+                ><span
+                  >Supaya hasilnya terasa personal. Datamu tidak disimpan.</span
+                >
+              </li>
+              <li>
+                <b>Lihat hasil dan tipsnya</b
+                ><span
+                  >Dapatkan gaya belajarmu dan langkah yang bisa langsung
+                  dipakai.</span
+                >
+              </li>
+            </ol>
+            <div class="center">
+              <button class="btn" type="button" data-start>
+                Coba sekarang
+              </button>
+            </div>
+          </section>
+
+          <section class="block">
+            <h2>Pertanyaan umum</h2>
+            <details>
+              <summary>Apakah gratis?</summary>
+              <p>Ya, kuis ini gratis dan tanpa login.</p>
+            </details>
+            <details>
+              <summary>Datanya disimpan?</summary>
+              <p>
+                Tidak. Nama dan email hanya dipakai untuk menyapa di halaman
+                hasil, dan tidak disimpan di mana pun.
+              </p>
+            </details>
+            <details>
+              <summary>Kuis ini berdasarkan apa?</summary>
+              <p>
+                Terinspirasi model VAK/VARK (visual, auditori, kinestetik).
+                Pertanyaannya disusun sendiri untuk keperluan tes ini.
+                Penelitian menunjukkan belum ada bukti kuat bahwa mencocokkan
+                cara belajar dengan "gaya" membuat hasil belajar lebih baik,
+                jadi anggap hasilnya sebagai gambaran awal untuk mencoba cara
+                belajar.
+                <button type="button" class="linkbtn" data-about>
+                  Baca selengkapnya
+                </button>
+              </p>
+            </details>
+            <details>
+              <summary>Seberapa akurat hasilnya?</summary>
+              <p>
+                Ini gambaran awal untuk mencoba cara belajar, bukan tes
+                psikologi atau label permanen. Kebanyakan orang memakai campuran
+                beberapa gaya.
+              </p>
+            </details>
+          </section>
+        </div>
+      </section>
+
+      <!-- ============ KUIS ============ -->
+      <section id="quiz" class="view" hidden>
+        <div class="wrap narrow-wide">
+          <div class="card quiz-card">
+            <div
+              class="progress"
+              role="progressbar"
+              aria-valuemin="0"
+              aria-valuemax="8"
+              aria-valuenow="0"
+              id="progress"
+            >
+              <span id="bar"></span>
+            </div>
+            <p class="muted" id="stepLabel" aria-live="polite"></p>
+            <h2 class="sr-only" tabindex="-1" id="quizTitle">
+              Kuis gaya belajar
+            </h2>
+            <div id="qList" class="q-list"></div>
+            <div class="nav-row">
+              <button class="btn btn-ghost" type="button" id="prevBtn">
+                Kembali
+              </button>
+              <button class="btn" type="button" id="nextBtn" disabled>
+                Lanjut
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ FORM NAMA & EMAIL ============ -->
+      <section id="gate" class="view" hidden>
+        <div class="wrap narrow">
+          <div class="card">
+            <h2 tabindex="-1" id="gateTitle">🎉 Satu langkah lagi!</h2>
+            <p class="muted">
+              Isi nama dan emailmu dulu biar hasilnya terasa personal. Ini hanya
+              demo, datamu tidak disimpan.
+            </p>
+            <form id="leadForm" novalidate>
+              <label for="name">Nama</label>
+              <input
+                id="name"
+                name="name"
+                type="text"
+                autocomplete="given-name"
+                placeholder="Nama panggilanmu"
+                maxlength="40"
+                required
+              />
+              <p class="err" id="nameErr" aria-live="polite"></p>
+              <label for="email">Email</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                placeholder="nama@email.com"
+                maxlength="80"
+                required
+              />
+              <p class="err" id="emailErr" aria-live="polite"></p>
+              <button class="btn btn-full" type="submit">Lihat hasilku</button>
+              <button
+                class="btn btn-ghost btn-full"
+                type="button"
+                id="gateBack"
+              >
+                Kembali ke soal
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ HASIL ============ -->
+      <section id="result" class="view" hidden data-type="v">
+        <div class="wrap narrow">
+          <div class="card result-card">
+            <span class="chip chip-type" id="rGreet"></span>
+            <div class="art" id="rArt"></div>
+            <h2 id="rTitle" tabindex="-1"></h2>
+            <p class="lead" id="rDesc"></p>
+            <div class="scores" id="scores"></div>
+            <h3>Tips belajar yang pas buat kamu</h3>
+            <ul class="tips" id="rTips"></ul>
+            <p class="muted small">
+              Ini gambaran awal, bukan diagnosis. Kebanyakan orang memakai
+              campuran beberapa gaya.
+              <button type="button" class="linkbtn" data-about>
+                Tentang kuis ini
+              </button>
+            </p>
+
+            <div class="share center">
+              <h3>Ajak temanmu coba juga</h3>
+              <div class="btn-row" centerini >
+                <button class="btn btn-wa" type="button" id="shareWa">
+                  Bagikan ke WhatsApp
+                </button>
+                <button class="btn btn-ghost" type="button" id="shareCopy">
+                  Salin tautan
+                </button>
+              </div>
+              <p class="muted small" id="copyMsg" aria-live="polite"></p>
+              <p class="muted small">
+                Untuk Instagram: salin tautan, lalu tempel di bio atau cerita.
+              </p>
+            </div>
+
+            <div class="btn-row">
+              <button class="btn" type="button" id="again">Ulangi kuis</button>
+              <button class="btn btn-ghost" type="button" id="home">
+                Kembali ke beranda
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      BelajarPas adalah produk fiktif untuk keperluan tes. Dibuat dengan HTML,
+      CSS, dan JavaScript tanpa backend.
+      <button type="button" class="linkbtn" data-about>Tentang kuis ini</button>
+    </footer>
+
+    <dialog id="about" aria-labelledby="aboutTitle">
+      <div class="dlg-body">
+        <h2 id="aboutTitle">Tentang kuis ini</h2>
+        <p>
+          Kuis ini terinspirasi model <b>VAK/VARK</b>, yaitu pembagian cara
+          belajar menjadi visual, auditori, dan kinestetik. Pertanyaannya
+          disusun sendiri untuk keperluan tes ini.
+        </p>
+        <p>
+          Orang memang punya kecenderungan cara belajar. Tapi penelitian (<a
+            href="https://pubmed.ncbi.nlm.nih.gov/26162104/"
+            target="_blank"
+            rel="noopener"
+            >Pashler dkk., 2008</a
+          >) menemukan belum ada bukti kuat bahwa mencocokkan cara belajar
+          dengan "gaya" membuat hasil belajar lebih baik.
+        </p>
+        <p>
+          Jadi anggap hasilnya sebagai
+          <b>gambaran awal untuk mencoba cara belajar</b>, bukan label permanen
+          atau tes psikologi. Kuis ini juga hanya 8 soal, jadi hasilnya kasar.
+        </p>
+        <button type="button" class="btn" id="aboutClose">Mengerti</button>
+      </div>
+    </dialog>
+    <script src="app.js"></script>
+  </body>
+</html>
